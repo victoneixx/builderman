@@ -3,6 +3,7 @@
   "resourceVersion": "1.6",
   "name": "builderman",
   "resources": [
+    {"id":{"name":"obj_level","path":"objects/obj_level/obj_level.yy",},"order":0,},
     {"id":{"name":"rm_game","path":"rooms/rm_game/rm_game.yy",},"order":0,},
   ],
   "Options": [
